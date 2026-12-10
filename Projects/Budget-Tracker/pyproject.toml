@@ -1,0 +1,8 @@
+[project]
+name = "budget_tracker"
+version = "0.1.0"
+description = "PERSONAL EXPENSE & BUDGET TRACKER"
+requires-python = ">=3.8"
+dependencies = [
+    "tabulate>=0.10.0",
+]
