@@ -1,27 +1,22 @@
 # Personal Budget Tracker
 
-A Python-based command-line application designed to help users manage their personal finances by tracking income and expenses. It allows users to record transactions, monitor their available balance, and review spending patterns through organized transaction records.
+A command-line application built with Python to manage personal income and expenses. It allows users to record transactions, track their balance, and monitor spending by category.
 
 ## Features
 
-- **Transaction Management:** Add income and expense records with details such as amount, description, and category.
-- **Transaction History:** View recorded transactions in an organized tabular format.
-- **Balance Overview:** Calculate total income, total expenses, and current balance.
-- **Category-wise Expense Tracking:** Review spending across different expense categories.
-- **Transaction Filtering:** Filter records based on transaction type (income or expense).
+- Add income and expense transactions.
+- View transaction history.
+- Calculate total income, expenses, and current balance.
+- Track expenses by category.
+- Filter transactions by type.
+- Display records in formatted tables.
 
-## Technologies Used
+## Built With
 
-- Python
-- Tabulate (for formatted table output)
+- Python 3.10+
+- Tabulate
 
-## Getting Started
-
-### Prerequisites
-
-Make sure Python is installed on your system.
-
-### Installation and Execution
+## Installation & Usage
 
 1. Clone the repository:
 
@@ -35,7 +30,7 @@ git clone <repository-url>
 cd Budget-Tracker
 ```
 
-3. Install the required dependency:
+3. Install dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -59,6 +54,5 @@ Budget-Tracker/
 
 ## Purpose
 
-This project was developed to apply Python programming fundamentals to a practical problem while gaining hands-on experience with functions, data structures, and external libraries.
-
+This project was developed to apply Python programming fundamentals to a practical financial management application while gaining hands-on experience with functions, data structures, and external libraries.
 
